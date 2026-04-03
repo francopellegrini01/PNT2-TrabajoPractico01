@@ -1,4 +1,4 @@
-//TP1 - parte1: Acceso a elementos y recorrido de arrays
+//TP1 - parte 1: Acceso a elementos y recorrido de arrays
 
 const productos = [
   { id: 1, nombre: "Remera", precio: 1500, categoria: "Ropa" },
@@ -20,7 +20,7 @@ productos.forEach((producto) => {
   console.log(`Producto: ${producto.nombre} - Precio: $${producto.precio}`);
 });
 
-//Tp1 - parte2: Métodos de transformación y filtrado
+//Tp1 - parte 2: Métodos de transformación y filtrado
 
 const nuevoVectorDeNombres = productos.map((producto) => producto.nombre);
 console.log(
@@ -44,3 +44,19 @@ const gorraEncontrada = productos.find(
   (producto) => producto.nombre === "Gorra",
 );
 console.log("¿se encontro gorra?: ", gorraEncontrada);
+
+//TP1 - parte 3 metodos de validacion
+
+const hayCalzado = productos.some(
+  (producto) => producto.categoria === "Calzado",
+);
+
+console.log("¿Hay algún producto de la categoría 'Calzado'?: ", hayCalzado);
+
+const sonTodosCaros = productos.every((producto) => producto.precio >= 5000);
+
+console.log("¿Todos los productos son mayores a 5000?: ", sonTodosCaros);
+
+const existeCampera = nuevoVectorDeNombres.includes("Campera");
+
+console.log("¿La campera se encuentra en el vector de nombres?", existeCampera);
