@@ -60,3 +60,24 @@ console.log("¿Todos los productos son mayores a 5000?: ", sonTodosCaros);
 const existeCampera = nuevoVectorDeNombres.includes("Campera");
 
 console.log("¿La campera se encuentra en el vector de nombres?", existeCampera);
+
+//TP1 - parte 4
+const productosOrdenados = productos.sort((a, b) => a.precio - b.precio);
+
+console.log("Productos ordenados por precio:", productosOrdenados);
+
+const mensajes = productos.map(
+  (producto) =>
+    `El producto ${producto.nombre} cuesta $${producto.precio} y pertenece a la categoría ${producto.categoria}.`,
+);
+
+console.log(mensajes);
+
+const nuevosProductos = [
+  { id: 6, nombre: "Medias", precio: 800, categoria: "Ropa" },
+  { id: 7, nombre: "Buzo", precio: 5500, categoria: "Ropa" },
+];
+
+const productosCombinados = [...productos, ...nuevosProductos];
+
+console.log(productosCombinados);
