@@ -19,3 +19,28 @@ console.log("Mostrando todos los productos mediante forEach: ");
 productos.forEach((producto) => {
   console.log(`Producto: ${producto.nombre} - Precio: $${producto.precio}`);
 });
+
+//Tp1 - parte2: Métodos de transformación y filtrado
+
+const nuevoVectorDeNombres = productos.map((producto) => producto.nombre);
+console.log(
+  "Nuevo vector con los nombres de los productos: ",
+  nuevoVectorDeNombres,
+);
+
+const vectorDeRopa = productos.filter(
+  (producto) => producto.categoria === "Ropa",
+);
+console.log("Mostrando productos que pertenezcan a la categoría 'Ropa')");
+console.log(vectorDeRopa);
+
+const vectorDeProductosCaros = productos.filter(
+  (producto) => producto.precio >= 3000,
+);
+console.log("Mostrando productos cuyo precio sea meyor a $3000: ");
+console.log(vectorDeProductosCaros);
+
+const gorraEncontrada = productos.find(
+  (producto) => producto.nombre === "Gorra",
+);
+console.log("¿se encontro gorra?: ", gorraEncontrada);
